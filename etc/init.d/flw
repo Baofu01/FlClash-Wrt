@@ -1,0 +1,16 @@
+#!/bin/sh /etc/rc.common
+USE_PROCD=1
+START=98
+STOP=12
+start_service() {
+ [ -s /etc/flw/profile.yaml ] || return 1
+ procd_open_instance
+ procd_set_param command /usr/libexec/rpcd/flw run
+ procd_set_param stdout 1
+ procd_set_param stderr 1
+ procd_set_param term_timeout 10
+ procd_close_instance
+}
+service_stopped() {
+ nft delete table inet flw 2>/dev/null || :
+}

@@ -1,0 +1,25 @@
+# secrets & runtime
+config.local.json
+*.local.json
+.env
+.DS_Store
+
+# router runtime / caches
+etc/flw/
+tmp/
+**/cache.db
+**/geoip.metadb
+**/key
+**/learn7
+**/pins7.json
+**/profile.yaml
+**/state.json
+
+# binaries (download separately)
+usr/lib/flw/mihomo
+*.exe
+*.msi
+
+# editor
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+{"admin/services/flw": {"title": "FlClash Wrt", "order": 57, "action": {"type": "view", "path": "flw9"}, "depends": {"acl": ["luci-app-flw"]}}}
